@@ -1,0 +1,6 @@
+project: savantenvs/PCGExtendedToolkit
+target: clipper
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_clipper
+    libfuzzer: true
+    timeout: 5

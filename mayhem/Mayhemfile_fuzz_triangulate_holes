@@ -1,0 +1,6 @@
+project: savantenvs/PCGExtendedToolkit
+target: triangulate-holes
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_triangulate_holes
+    libfuzzer: true
+    timeout: 5

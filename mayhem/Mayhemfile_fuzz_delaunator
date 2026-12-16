@@ -1,0 +1,9 @@
+project: savantenvs/PCGExtendedToolkit
+target: delaunator
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/delaunator/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_delaunator
+    libfuzzer: true
+    timeout: 5

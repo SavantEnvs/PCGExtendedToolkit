@@ -1,0 +1,6 @@
+project: savantenvs/PCGExtendedToolkit
+target: offset
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_offset
+    libfuzzer: true
+    timeout: 5

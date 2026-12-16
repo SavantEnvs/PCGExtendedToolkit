@@ -1,0 +1,6 @@
+project: savantenvs/PCGExtendedToolkit
+target: rectclip
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_rectclip
+    libfuzzer: true
+    timeout: 5
